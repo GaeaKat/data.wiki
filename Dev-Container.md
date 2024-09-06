@@ -29,7 +29,7 @@ If you haven't cloned the repository yet:
 1. Open a terminal (you can use VS Code's integrated terminal).
 2. Run the following command:
    ```bash
-   git clone https://github.com/DanielKrawisz/data.git
+   git clone https://github.com/your-org/data.git
    ```
 
 Replace `your-org` with the actual GitHub organization or user hosting the project.
@@ -101,7 +101,7 @@ By default, Git configurations inside the Dev Container are separate from your l
 
    - Change the Git remote URL:
      ```bash
-     git remote set-url origin https://github.com/your-org/gigamonkey-data.git
+     git remote set-url origin https://github.com/your-org/data.git
      ```
    - Use your GitHub username and a Personal Access Token when prompted for credentials.
 
